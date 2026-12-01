@@ -1,0 +1,10 @@
+{
+  "name": "butter-boutique",
+  "version": "1.0.0",
+  "description": "Butter Boutique — We don't just bake, we create!",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

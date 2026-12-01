@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Butter Boutique — We don’t just bake, we create! 🎂</title>
+  <meta name="description" content="Butter Boutique — We don’t just bake, we create! Custom celebration cakes, signature bakes, cupcakes, and dessert boxes priced in LKR." />
+  <link rel="icon" type="image/png" href="assets/images/butter-boutique-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#menu">Skip to cake menu</a>
+
+  <!-- Top Announcement Strip -->
+  <div class="announcement-bar" role="region" aria-label="Bakery notice">
+    <p>Open Daily until 12:00 AM &middot; Dine-in &amp; Takeaway &middot; Call <a href="tel:+94117755377">0117 755 377</a></p>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Butter Boutique Home">
+        <img
+          src="assets/images/butter-boutique-logo.png"
+          alt="Butter Boutique logo"
+          class="brand-logo"
+          width="48"
+          height="48"
+        />
+        <span class="brand-text">
+          <span class="brand-name">Butter Boutique</span>
+          <span class="brand-sub">Artisanal Cake Studio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#services">Offerings</a>
+        <a href="#menu">Cake Menu</a>
+        <a href="#custom-studio">Custom Builder</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#order-form">Order</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-button" id="open-cart-btn" aria-label="Open order bag" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Bag</span>
+          <span class="bag-count" id="cart-count">0</span>
+        </button>
+
+        <a href="#order-form" class="btn btn-primary btn-sm hide-mobile">Order</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#services">Offerings</a>
+      <a href="#menu">Cake Menu</a>
+      <a href="#custom-studio">Custom Builder</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#order-form">Order</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- High-Converting Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">4.4 &#9733; (2,025 Google Reviews)</div>
+          <h1>We don&rsquo;t just bake, <em>we create!</em> 🎂</h1>
+          <p class="hero-lead">
+            Colombo&rsquo;s beloved cake shop &amp; dessert boutique. Enjoy dine-in and takeaway until midnight, order on Uber Eats, or reserve a bespoke celebration cake.
+          </p>
+          <div class="hero-cta">
+            <a href="https://www.ubereats.com/lk/store/butter-boutique-rosmead/-5Q_ek_RQGmd0w0wHdxTeg" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Order on Uber Eats</a>
+            <a href="#order-form" class="btn btn-secondary btn-lg">Order on Messenger</a>
+            <a href="tel:+94117755377" class="btn btn-secondary btn-lg">Call to Order</a>
+          </div>
+          <div class="hero-pillars">
+            <div class="pillar">
+              <strong>4.4 &#9733; Google Rated</strong>
+              <span>2,025+ customer reviews</span>
+            </div>
+            <div class="pillar">
+              <strong>Dine-in &amp; Takeaway</strong>
+              <span>Open till 12:00 AM daily</span>
+            </div>
+            <div class="pillar">
+              <strong>LKR 2,000&ndash;4,000 / person</strong>
+              <span>Café slices &amp; whole cakes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-arch">
+            <img
+              src="assets/images/hero-floral-cake.jpg"
+              alt="Handcrafted Butter Boutique floral tiered celebration cake"
+              class="hero-image"
+            />
+          </div>
+          <div class="floating-card floating-card-badge">
+            <img src="assets/images/butter-boutique-logo.png" alt="" width="40" height="40" aria-hidden="true" />
+            <div>
+              <strong>Butter Boutique</strong>
+              <span>Baked Fresh Daily</span>
+            </div>
+          </div>
+          <div class="floating-card floating-card-pick">
+            <span class="pick-tag">Signature Favorite</span>
+            <strong>Floral Vanilla Tier</strong>
+            <span>Starting from LKR 6,800</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services & Packages -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">What We Offer</span>
+          <h2>Crafted for Every Sweet Occasion</h2>
+          <p class="section-subtitle">
+            Whether it is an intimate birthday dinner, a milestone wedding, or an office treat box, every bake is crafted from scratch.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-service-card data-service-id="signature" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="service-detail-modal">
+            <span class="service-tag">Birthdays &amp; Milestones</span>
+            <h3>Signature &amp; Theme Cakes</h3>
+            <p>Moist sponge layers paired with silky buttercream or rich ganache, styled with your chosen palette and topper.</p>
+            <strong class="service-price">From LKR 5,500</strong>
+          <span class="service-card-action">Tap for details &amp; ordering <span aria-hidden="true">&rarr;</span></span>
+          </article>
+
+          <article class="service-card" data-service-card data-service-id="tiered" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="service-detail-modal">
+            <span class="service-tag">Weddings &amp; Engagements</span>
+            <h3>Bespoke Tiered Cakes</h3>
+            <p>Two- and three-tier architectural cakes featuring custom flavor combinations, pressed florals, and elegant finishes.</p>
+            <strong class="service-price">From LKR 18,500</strong>
+          <span class="service-card-action">Tap for details &amp; ordering <span aria-hidden="true">&rarr;</span></span>
+          </article>
+
+          <article class="service-card" data-service-card data-service-id="treat-box" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="service-detail-modal">
+            <span class="service-tag">Gifting &amp; Events</span>
+            <h3>Cupcakes &amp; Dessert Boxes</h3>
+            <p>Curated boxes of 6 or 12 gourmet cupcakes and tartlets—ready for gifting, tea tables, and corporate events.</p>
+            <strong class="service-price">From LKR 3,900</strong>
+          <span class="service-card-action">Tap for details &amp; ordering <span aria-hidden="true">&rarr;</span></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+  <div class="modal-backdrop" id="service-detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="service-detail-title">
+    <div class="modal-card service-detail-card">
+      <button type="button" class="icon-close" id="close-service-detail-btn" aria-label="Close offering details">&times;</button>
+      <span class="service-tag" id="service-detail-tag"></span>
+      <h2 id="service-detail-title"></h2>
+      <p class="service-detail-copy" id="service-detail-copy"></p>
+      <strong class="service-price" id="service-detail-price"></strong>
+      <p class="service-detail-note">Choose this option to fill it into your order form. You can add your date, flavors, and design details there.</p>
+      <button type="button" class="btn btn-primary btn-block btn-lg" id="service-order-btn">Continue to Order Form</button>
+    </div>
+  </div>
+    <!-- Signature Cake Menu -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Our Menu (LKR)</span>
+            <h2>Signature Cakes &amp; Treat Boxes</h2>
+          </div>
+          <p class="section-subtitle">
+            Filter by style or dietary preference, select your cake weight, or click Quick View to inspect tasting notes.
+          </p>
+        </div>
+
+        <div class="ubereats-menu-cta">
+          <span>Want delivery?</span>
+          <a class="btn btn-primary btn-sm" href="https://www.ubereats.com/lk/store/butter-boutique-rosmead/-5Q_ek_RQGmd0w0wHdxTeg" target="_blank" rel="noopener noreferrer">Order the Menu on Uber Eats</a>
+        </div>        <div class="catalog-toolbar">
+          <div class="category-tabs" role="tablist" aria-label="Cake categories" id="category-tabs">
+            <button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">All Bakes</button>
+            <button type="button" class="tab-btn" data-category="signature" role="tab" aria-selected="false">Signature</button>
+            <button type="button" class="tab-btn" data-category="celebration" role="tab" aria-selected="false">Celebration</button>
+            <button type="button" class="tab-btn" data-category="wedding" role="tab" aria-selected="false">Wedding &amp; Tiered</button>
+            <button type="button" class="tab-btn" data-category="eggless-gf" role="tab" aria-selected="false">Eggless &amp; GF</button>
+            <button type="button" class="tab-btn" data-category="tarts" role="tab" aria-selected="false">Cupcakes &amp; Tarts</button>
+          </div>
+
+          <div class="catalog-filters">
+            <div class="dietary-pills" aria-label="Dietary filters">
+              <button type="button" class="pill-filter" data-diet="eggless">Eggless</button>
+              <button type="button" class="pill-filter" data-diet="gluten-free">Gluten-Free</button>
+              <button type="button" class="pill-filter" data-diet="nut-free">Nut-Free</button>
+            </div>
+
+            <div class="search-sort-group">
+              <label class="search-box" aria-label="Search cakes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="search" id="cake-search" placeholder="Search chocolate, strawberry, lemon..." />
+              </label>
+
+              <select id="cake-sort" class="sort-select" aria-label="Sort cakes">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="cake-grid" id="cake-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Custom Cake Studio -->
+    <section class="section studio-section" id="custom-studio">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Custom Cake Studio</span>
+            <h2>Build Your Own Cake</h2>
+          </div>
+          <p class="section-subtitle">
+            Mix and match tiers, sponge flavors, fillings, and finishes with instant LKR pricing and a live visual preview.
+          </p>
+        </div>
+
+        <div class="studio-layout">
+          <div class="studio-preview-card">
+            <div class="preview-header">
+              <span class="preview-badge">Live Custom Preview</span>
+              <span class="preview-servings" id="custom-servings">Serves 12&ndash;16</span>
+            </div>
+
+            <div class="cake-stage" aria-label="Live custom cake illustration">
+              <div id="custom-cake-svg-wrap" class="cake-svg-wrap"></div>
+              <div class="cake-plaque-preview" id="plaque-preview" aria-live="polite">Happy Birthday</div>
+            </div>
+
+            <div class="preview-specs" id="custom-specs-summary"></div>
+
+            <div class="preview-footer">
+              <div>
+                <span class="price-label">Estimated Price</span>
+                <strong class="custom-price" id="custom-price">LKR 8,200</strong>
+              </div>
+              <button type="button" class="btn btn-primary btn-lg" id="add-custom-cake-btn">
+                Add Custom Cake to Bag
+              </button>
+            </div>
+          </div>
+
+          <div class="studio-controls">
+            <div class="control-group">
+              <div class="control-label">
+                <span>1. Select Weight &amp; Tiers</span>
+                <small>48h notice for custom tiers</small>
+              </div>
+              <div class="option-grid option-grid-2" id="tier-options"></div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>2. Choose Sponge Flavor</span>
+              </div>
+              <div class="option-grid option-grid-3" id="sponge-options"></div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>3. Filling &amp; Frosting</span>
+              </div>
+              <div class="option-grid option-grid-3" id="filling-options"></div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>4. Artistic Finish</span>
+              </div>
+              <div class="option-grid option-grid-2" id="finish-options"></div>
+            </div>
+
+            <div class="control-row-split">
+              <div class="control-group">
+                <label class="control-label" for="custom-inscription">
+                  <span>5. Cake Topper / Message</span>
+                  <small id="inscription-counter">14 / 32</small>
+                </label>
+                <input
+                  type="text"
+                  id="custom-inscription"
+                  class="text-input"
+                  maxlength="32"
+                  value="Happy Birthday"
+                  placeholder="e.g., Happy Anniversary!"
+                />
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="custom-dietary">
+                  <span>6. Dietary Option</span>
+                </label>
+                <select id="custom-dietary" class="text-input">
+                  <option value="standard">Classic Recipe (Included)</option>
+                  <option value="eggless">Eggless Recipe (+LKR 900)</option>
+                  <option value="gluten-free">Gluten-Free Almond (+LKR 1,200)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & About Butter Boutique -->
+    <section class="section why-section" id="about">
+      <div class="container">
+        <div class="craft-grid">
+          <div class="craft-story">
+            <span class="eyebrow">About Butter Boutique</span>
+            <h2>Baked fresh, styled thoughtfully, made with real butter.</h2>
+            <p>
+              Visit our boutique café for freshly brewed coffee, breakfast dining, dessert plates, and custom celebration cakes.
+            </p>
+
+            <div class="about-info-grid" aria-label="Store amenities and services">
+              <div class="about-card">
+                <div class="about-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <div>
+                  <strong>Service Options</strong>
+                  <span>On-site services &bull; Takeaway &bull; Dine-in <em>(No Delivery)</em></span>
+                </div>
+              </div>
+
+              <div class="about-card">
+                <div class="about-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                </div>
+                <div>
+                  <strong>Offerings</strong>
+                  <span>Coffee &amp; handcrafted cakes</span>
+                </div>
+              </div>
+
+              <div class="about-card">
+                <div class="about-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+                </div>
+                <div>
+                  <strong>Dining Options</strong>
+                  <span>Breakfast &amp; all-day treats</span>
+                </div>
+              </div>
+
+              <div class="about-card">
+                <div class="about-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                </div>
+                <div>
+                  <strong>Amenities</strong>
+                  <span>Toilet available on-site</span>
+                </div>
+              </div>
+
+              <div class="about-card">
+                <div class="about-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                </div>
+                <div>
+                  <strong>Payments</strong>
+                  <span>Credit cards &bull; Debit cards &bull; NFC mobile payments</span>
+                </div>
+              </div>
+
+              <div class="about-card">
+                <div class="about-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+                </div>
+                <div>
+                  <strong>Parking</strong>
+                  <span>Free parking lot</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tasting-box-card">
+              <div>
+                <span class="badge badge-pink">Gift &amp; Tasting Favorite</span>
+                <h3>Butter Boutique Treat Box (6 Assorted)</h3>
+                <p>Sample six signature flavors in one box—perfect for gifting or choosing wedding flavors.</p>
+              </div>
+              <div class="tasting-box-action">
+                <strong>LKR 4,200</strong>
+                <button type="button" class="btn btn-primary" id="add-tasting-box-btn">Add Treat Box</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="craft-collage">
+            <figure class="collage-card collage-tall">
+              <img src="assets/images/patisserie-assortment.jpg" alt="Cupcakes and seasonal fruit tarts prepared at Butter Boutique" loading="lazy" />
+              <figcaption>Cupcakes &amp; seasonal tartlets</figcaption>
+            </figure>
+            <figure class="collage-card">
+              <img src="assets/images/pistachio-rose-cake.jpg" alt="Pastel pistachio rose cake decorated with crushed pistachios and rose petals" loading="lazy" />
+              <figcaption>Signature pistachio &amp; rose</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Customer Reviews Section -->
+    <section class="section reviews-section" id="reviews" aria-label="Customer Google reviews">
+      <div class="container">
+        <div class="reviews-header-card">
+          <div>
+            <span class="eyebrow">Google Reviews</span>
+            <h2>Guest Experiences at Butter Boutique</h2>
+            <p class="section-subtitle">
+              Rated <strong>4.4 out of 5</strong> across <strong>2,025 Google reviews</strong> for our handcrafted cakes, coffee, and café atmosphere.
+            </p>
+          </div>
+          <div class="google-score-pill" aria-label="4.4 out of 5 stars from 2,025 Google reviews">
+            <span class="score-num">4.4</span>
+            <div>
+              <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="score-sub">2,025 Google Reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid"></div>
+
+        <!-- Interactive Leave a Review Form -->
+        <form class="leave-review-card" id="review-form" novalidate>
+          <div class="leave-review-head">
+            <div>
+              <span class="eyebrow">Share Your Experience</span>
+              <h3>Leave a Review for Butter Boutique</h3>
+              <p>Tried our cakes, cheesecake, or coffee? Share your thoughts with future guests.</p>
+            </div>
+            <div class="star-picker" role="radiogroup" aria-label="Select star rating" id="review-star-picker">
+              <button type="button" class="star-btn active" data-rating="1" aria-label="1 star">&#9733;</button>
+              <button type="button" class="star-btn active" data-rating="2" aria-label="2 stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-rating="3" aria-label="3 stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-rating="4" aria-label="4 stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-rating="5" aria-label="5 stars">&#9733;</button>
+            </div>
+          </div>
+
+          <div class="review-form-grid">
+            <div class="form-field">
+              <label for="rev-name">Your Name</label>
+              <input id="rev-name" type="text" class="text-input" placeholder="Nethmi Silva" required />
+            </div>
+            <div class="form-field">
+              <label for="rev-visit">Visit Type</label>
+              <select id="rev-visit" class="text-input">
+                <option value="Dine-in">Dine-in</option>
+                <option value="Takeaway">Takeaway</option>
+                <option value="Custom Order">Custom Order</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="rev-item">Favorite Cake / Drink (Optional)</label>
+              <input id="rev-item" type="text" class="text-input" placeholder="Blueberry Cheesecake, Matcha Latte" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="rev-text">Your Review</label>
+            <textarea id="rev-text" rows="2" class="text-input" placeholder="Tell us about the flavors, service, or atmosphere..." required></textarea>
+          </div>
+
+          <div class="review-form-actions">
+            <button type="submit" class="btn btn-primary">Post Review</button>
+            <p class="form-feedback" id="review-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Order Form, Opening Hours & Support -->
+    <section class="section visit-section" id="order">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <span class="eyebrow">Order &amp; Opening Hours</span>
+          <h2>Place Your Order</h2>
+          <p class="visit-lead">
+            Have a theme or celebration date in mind? Send an order inquiry on Messenger or call us, and check our bakery hours below.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card hours-card">
+              <div class="hours-card-heading">
+                <span class="hours-clock" aria-hidden="true">&#9716;</span>
+                <div>
+                  <span class="hours-eyebrow">Every day</span>
+                  <h3>Open until midnight</h3>
+                </div>
+                <span class="hours-badge"><span aria-hidden="true"></span> Daily</span>
+              </div>
+              <p>Dine-in &amp; takeaway available until 12:00 AM.</p>
+            </div>
+            <div class="info-card">
+              <h3>Phone &amp; Social</h3>
+              <p><a class="info-link" href="tel:+94117755377">0117 755 377 · Call to order or update</a><br /><a class="info-link" href="#order-form">Order on Messenger</a><br /><a class="info-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a> &middot; <a class="info-link" href="https://www.ubereats.com/lk/store/butter-boutique-rosmead/-5Q_ek_RQGmd0w0wHdxTeg" target="_blank" rel="noopener noreferrer">Uber Eats</a></p>
+            </div>
+            <div class="info-card">
+              <h3>Service &amp; Price Range</h3>
+              <p>&#10003; Dine-in &middot; &#10003; Takeaway<br />LKR 2,000&ndash;4,000 per person (4.4 &#9733;)</p>
+            </div>
+          </div>
+
+          
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How early should I book a custom cake?</summary>
+              <p>Please place custom orders at least 2&ndash;3 days in advance for single-tier cakes, and 1&ndash;2 weeks ahead for multi-tier wedding or engagement cakes.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I share an inspiration photo on Messenger?</summary>
+              <p>Yes! Submit the form to copy your order message. Then choose Order via Messenger, paste it into the chat, and attach your reference photo if needed.</p>
+            </details>
+          </div>
+        </div>
+
+        <form class="inquiry-card" id="order-form" novalidate>
+          <span class="eyebrow">Order Form</span>
+          <h3>Place Your Order</h3>
+          <p>Choose Dine-in or Takeaway. Dine-in orders need a date and preferred time; takeaway orders need a pickup date. Copy the message, then open Messenger and send it.</p>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="inq-name">Your Name</label>
+              <input id="inq-name" name="name" type="text" class="text-input" placeholder="Amaya Perera" required />
+            </div>
+            <div class="form-field">
+              <label for="inq-phone">Your Phone Number</label>
+              <input id="inq-phone" name="phone" type="tel" class="text-input" placeholder="077 123 4567" required />
+            </div>
+            <div class="form-field">
+              <label for="inq-service">Cake / Package Interest</label>
+              <select id="inq-service" name="service" class="text-input" required>
+  <option value="" disabled selected>Select a cake or package</option>
+</select>
+            </div>
+            <div class="form-field">
+              <label for="inq-fulfillment">Dine-in or Takeaway</label>
+              <select id="inq-fulfillment" name="fulfillment" class="text-input" required>
+                <option value="" disabled selected>Choose Dine-in or Takeaway</option>
+                <option value="dine-in">Dine-in</option>
+                <option value="takeaway">Takeaway</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label id="inq-date-label" for="inq-date">Order Date</label>
+              <input id="inq-date" name="date" type="date" class="text-input" required />
+            </div>
+            <div class="form-field" id="inq-time-field" hidden>
+              <label for="inq-time">Preferred Dine-in Time</label>
+              <input id="inq-time" name="time" type="time" class="text-input" />
+            </div>
+          </div>
+
+          <div class="form-grid order-options-grid">
+            <div class="form-field">
+              <label for="inq-flavor">Flavor Preference</label>
+              <select id="inq-flavor" name="flavor" class="text-input">
+                <option value="">No preference / selected cake recipe</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="inq-weight">Cake Size / Weight</label>
+              <select id="inq-weight" name="weight" class="text-input">
+                <option value="">Select a cake or package first</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="inq-theme">Theme / Occasion</label>
+              <select id="inq-theme" name="theme" class="text-input">
+                <option value="">Choose a theme (optional)</option>
+                <option>Birthday</option>
+                <option>Wedding / Engagement</option>
+                <option>Anniversary</option>
+                <option>Baby Shower</option>
+                <option>Graduation</option>
+                <option>Corporate / Event</option>
+                <option>Other / Custom Theme</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="inq-notes">Additional Order Notes</label>
+            <textarea id="inq-notes" name="notes" rows="3" class="text-input" placeholder="Colors, decoration ideas, message on the cake, or other requests..."></textarea>
+          </div>
+
+          <div class="order-form-actions">
+            <button type="submit" class="btn btn-primary btn-block btn-lg">Copy Order Message</button>
+            <button type="reset" class="btn btn-secondary btn-block btn-lg" id="clear-order-form-btn">Clear Form</button>
+          </div>
+          <textarea id="order-message-preview" class="text-input order-message-preview" rows="6" readonly hidden aria-label="Your prepared order message"></textarea>
+          <p class="form-feedback" id="inquiry-feedback" role="status" aria-live="polite"></p>
+          <a id="order-messenger-button" class="btn btn-primary btn-block btn-lg messenger-order-action" href="https://m.me/487130154797968" target="_blank" rel="noopener noreferrer" hidden>Order via Messenger</a>
+        </form>
+
+      <section class="location-map-card" aria-labelledby="location-map-title">
+            <div class="location-map-heading">
+              <div>
+                <span class="eyebrow">Find Us</span>
+                <h3 id="location-map-title">Visit Butter Boutique</h3>
+              </div>
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=70+Rosmead+Pl%2C+Colombo+00700" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            </div>
+            <iframe
+              class="location-map"
+              title="Map showing Butter Boutique at 70 Rosmead Place, Colombo 00700"
+              src="https://www.google.com/maps?q=70+Rosmead+Pl%2C+Colombo+00700&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Light Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/butter-boutique-logo.png" alt="Butter Boutique logo" width="44" height="44" class="brand-logo" />
+        <div>
+          <span class="brand-name">Butter Boutique</span>
+          <p class="footer-note">We don&rsquo;t just bake, we create! 🎂 &middot; 70 Rosmead Pl, Colombo 00700 &middot; 0117 755 377</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#services">Offerings</a>
+        <a href="#menu">Cake Menu</a>
+        <a href="#custom-studio">Custom Builder</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#order-form">Order</a>
+      </div>
+
+      <p class="copyright">&copy; <span id="year-now"></span> Butter Boutique. All rights reserved.</p>
+      <p class="developer-credit">Developed by <strong>Nimesh Dilshan</strong></p>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="quick-view-modal" hidden role="dialog" aria-modal="true" aria-labelledby="qv-title">
+    <div class="modal-card quick-view-card">
+      <button type="button" class="icon-close" id="close-qv-btn" aria-label="Close cake details">&times;</button>
+      <div class="qv-media">
+        <img id="qv-image" src="" alt="" />
+      </div>
+      <div class="qv-body">
+        <div class="qv-badges" id="qv-badges"></div>
+        <h3 id="qv-title"></h3>
+        <p class="qv-price" id="qv-price"></p>
+        <p class="qv-desc" id="qv-desc"></p>
+
+        <div class="qv-meta">
+          <div>
+            <strong>Tasting Notes</strong>
+            <span id="qv-notes"></span>
+          </div>
+          <div>
+            <strong>Allergens</strong>
+            <span id="qv-allergens"></span>
+          </div>
+        </div>
+
+        <div class="qv-section">
+          <span class="qv-label">Select Weight / Size</span>
+          <div class="size-pills" id="qv-sizes"></div>
+        </div>
+
+        <div class="qv-section">
+          <label class="qv-label" for="qv-gift-note">Cake Message / Gift Note (Optional)</label>
+          <input type="text" id="qv-gift-note" class="text-input" maxlength="60" placeholder="Happy Birthday!" />
+        </div>
+
+        <button type="button" class="btn btn-primary btn-block" id="qv-add-btn">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Order Bag Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="drawer-header">
+      <div>
+        <h2 id="cart-title">Your Order Bag</h2>
+        <span id="cart-subtitle">0 items selected</span>
+      </div>
+      <button type="button" class="icon-close" id="close-cart-btn" aria-label="Close order bag">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cart-items-container"></div>
+
+    <div class="drawer-footer" id="cart-footer">
+      <div class="fulfillment-box">
+        <div class="fulfillment-toggle" role="radiogroup" aria-label="Fulfillment method">
+          <button type="button" class="fulfillment-btn active" data-method="pickup">Takeaway (70 Rosmead Pl)</button>
+          <button type="button" class="fulfillment-btn" data-method="dinein">Dine-in Pre-Order</button>
+        </div>
+
+        <div class="fulfillment-fields">
+          <div>
+            <label for="order-date">Date</label>
+            <input type="date" id="order-date" class="text-input text-input-sm" />
+          </div>
+          <div>
+            <label for="order-slot">Time Window</label>
+            <select id="order-slot" class="text-input text-input-sm">
+              <option value="11:00 AM - 2:00 PM">11 AM &ndash; 2 PM</option>
+              <option value="2:00 PM - 6:00 PM">2 PM &ndash; 6 PM</option>
+              <option value="6:00 PM - 11:30 PM">6 PM &ndash; 11:30 PM</option>
+            </select>
+          </div>
+        </div>
+        <p class="ubereats-hint">For delivery, order via <a href="https://www.ubereats.com/lk/store/butter-boutique-rosmead/-5Q_ek_RQGmd0w0wHdxTeg" target="_blank" rel="noopener noreferrer">Uber Eats</a>.</p>
+      </div>
+
+      <div class="cart-totals">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">LKR 0</span>
+        </div>
+        <div class="total-row">
+          <span>Service</span>
+          <span id="cart-delivery">Takeaway</span>
+        </div>
+        <div class="total-row total-row-grand">
+          <strong>Estimated Total</strong>
+          <strong id="cart-total">LKR 0</strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block btn-lg" id="checkout-btn">
+        Send Order via Messenger
+      </button>
+    </div>
+  </aside>
+
+  <!-- Order Confirmation / Messenger Launch Modal -->
+  <div class="modal-backdrop" id="order-modal" hidden role="dialog" aria-modal="true" aria-labelledby="order-confirm-title">
+    <div class="modal-card order-confirm-card">
+      <div class="confirm-icon" aria-hidden="true">&#10003;</div>
+      <span class="eyebrow">Order Summary Ready</span>
+      <h3 id="order-confirm-title">Thank you for choosing Butter Boutique!</h3>
+      <p id="order-confirm-summary"></p>
+      <div class="order-receipt" id="order-receipt"></div>
+      <div class="confirm-actions">
+        <a id="order-wa-link" href="https://m.me/487130154797968" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+          Open Messenger
+        </a>
+          <a href="tel:+94117755377" class="btn btn-secondary btn-block">Call to Update Order</a>
+        <button type="button" class="btn btn-secondary btn-block" id="close-order-modal-btn">
+          Back to Menu
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="page-up-btn" id="page-up-btn" aria-label="Back to top" title="Back to top">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
